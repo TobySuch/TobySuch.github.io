@@ -12,7 +12,7 @@
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "^7.4.14",
     "chess.js": "^1.4.0",
     "clsx": "^2.1.1",
