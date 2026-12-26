@@ -211,7 +211,7 @@ const GENERATORS: GeneratorDef[] = [
   },
 ];
 
-export function generateDailyQuestions(n: number, count = 10, rng: Rng = Math.random): Question[] {
+export function generateDailyQuestions(n: number, rng: Rng, count = 10): Question[] {
   return shuffle(rng, GENERATORS)
     .slice(0, count)
     .map((generator) => generator.generate(n, rng));
