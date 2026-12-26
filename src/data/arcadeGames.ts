@@ -15,7 +15,7 @@ export const arcadeGames: ArcadeGame[] = [
   {
     slug: "number-of-the-day",
     title: "Number of the Day",
-    description: "A random number and ten KS3 maths questions built around it — round it, factor it, spot the pattern.",
+    description: "A new number every day and ten KS3 maths questions built around it — round it, factor it, spot the pattern.",
     icon: "🔢",
   },
   {
